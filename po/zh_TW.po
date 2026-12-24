@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: blur-my-shell@aunetx\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-12 12:56+0800\n"
+"POT-Creation-Date: 2026-12-24 06:18+0000\n"
 "PO-Revision-Date: 2025-04-06 17:37+0000\n"
 "Last-Translator: oi-io <boss@oi-io.cc>\n"
 "Language-Team: Chinese (Traditional Han script) <https://hosted.weblate.org/"
@@ -45,161 +45,213 @@ msgid ""
 "to read."
 msgstr "模糊效果的亮度，數值越高文字越難閱讀。"
 
-#: src/effects/color/info.js:10 src/effects/color/info.js:15
-#: src/effects/color/info.js:41 src/effects/effect_groups.js:11
+#: src/effects/color/info.js:11 src/effects/color/info.js:16
+#: src/effects/color/info.js:42 src/effects/effect_groups.js:11
 #: src/effects/texture/info.js:51
 msgid "Color"
 msgstr "顏色"
 
-#: src/effects/color/info.js:11
+#: src/effects/color/info.js:12
 msgid "An effect that blends a color into the pipeline."
 msgstr "一個將顏色混進管線(pipeline)的效果。"
 
-#: src/effects/color/info.js:16
+#: src/effects/color/info.js:17
 msgid ""
 "The color to blend in. The blending amount is controlled by the opacity of "
 "the color."
 msgstr "要融入的顏色。混合量由顏色的不透明度控制。"
 
-#: src/effects/color/info.js:21 src/effects/texture/info.js:31
+#: src/effects/color/info.js:22 src/effects/texture/info.js:31
 msgid "Blend mode"
 msgstr "混合模式"
 
-#: src/effects/color/info.js:22
+#: src/effects/color/info.js:23
 msgid "How the color is blended in."
 msgstr "顏色的混合方式。"
 
-#: src/effects/color/info.js:25 src/effects/texture/info.js:35
+#: src/effects/color/info.js:26 src/effects/texture/info.js:35
 #: resources/ui/pages/applications.ui:42
 #: resources/ui/pages/shell/app-folders.ui:28
 #: resources/ui/pages/shell/component.ui:28 resources/ui/pages/shell/dash.ui:44
 #: resources/ui/pages/shell/overview.ui:28 resources/ui/pages/shell/panel.ui:45
-#: resources/ui/pages/shell/popup.ui:46
+#: resources/ui/pages/shell/popup.ui:52
 msgid "Normal"
 msgstr "預設"
 
-#: src/effects/color/info.js:26 src/effects/texture/info.js:36
+#: src/effects/color/info.js:27 src/effects/texture/info.js:36
 msgid "Multiply"
 msgstr "正片疊底"
 
-#: src/effects/color/info.js:27 src/effects/texture/info.js:37
+#: src/effects/color/info.js:28 src/effects/texture/info.js:37
 msgid "Screen"
 msgstr "濾色"
 
-#: src/effects/color/info.js:28 src/effects/texture/info.js:38
+#: src/effects/color/info.js:29 src/effects/texture/info.js:38
 msgid "Overlay"
 msgstr "疊加"
 
-#: src/effects/color/info.js:29 src/effects/texture/info.js:39
+#: src/effects/color/info.js:30 src/effects/texture/info.js:39
 msgid "Darken"
 msgstr "變暗"
 
-#: src/effects/color/info.js:30 src/effects/texture/info.js:40
+#: src/effects/color/info.js:31 src/effects/texture/info.js:40
 msgid "Lighten"
 msgstr "變亮"
 
-#: src/effects/color/info.js:31 src/effects/texture/info.js:41
+#: src/effects/color/info.js:32 src/effects/texture/info.js:41
 msgid "Plus darker"
 msgstr "相加變暗"
 
-#: src/effects/color/info.js:32 src/effects/texture/info.js:42
+#: src/effects/color/info.js:33 src/effects/texture/info.js:42
 msgid "Plus lighter"
 msgstr "相加變亮"
 
-#: src/effects/color/info.js:33 src/effects/texture/info.js:43
+#: src/effects/color/info.js:34 src/effects/texture/info.js:43
 msgid "Color dodge"
 msgstr "顏色減淡"
 
-#: src/effects/color/info.js:34 src/effects/texture/info.js:44
+#: src/effects/color/info.js:35 src/effects/texture/info.js:44
 msgid "Color burn"
 msgstr "顏色加深"
 
-#: src/effects/color/info.js:35 src/effects/texture/info.js:45
+#: src/effects/color/info.js:36 src/effects/texture/info.js:45
 msgid "Hard light"
 msgstr "強光"
 
-#: src/effects/color/info.js:36 src/effects/texture/info.js:46
+#: src/effects/color/info.js:37 src/effects/texture/info.js:46
 msgid "Soft light"
 msgstr "柔光"
 
-#: src/effects/color/info.js:37 src/effects/texture/info.js:47
+#: src/effects/color/info.js:38 src/effects/texture/info.js:47
 msgid "Difference"
 msgstr "差值"
 
-#: src/effects/color/info.js:38 src/effects/texture/info.js:48
+#: src/effects/color/info.js:39 src/effects/texture/info.js:48
 msgid "Exclusion"
 msgstr "排除"
 
-#: src/effects/color/info.js:39 src/effects/texture/info.js:49
+#: src/effects/color/info.js:40 src/effects/texture/info.js:49
 msgid "Hue"
 msgstr "色相"
 
-#: src/effects/color/info.js:40 src/effects/color/info.js:93
+#: src/effects/color/info.js:41 src/effects/color/info.js:135
 #: src/effects/texture/info.js:50 src/effects/wave/info.js:67
 msgid "Saturation"
 msgstr "飽和度"
 
-#: src/effects/color/info.js:42 src/effects/color/info.js:49
+#: src/effects/color/info.js:43 src/effects/color/info.js:91
 #: src/effects/texture/info.js:52
 msgid "Luminosity"
 msgstr "亮度"
 
 #: src/effects/color/info.js:50
+msgid "Adaptive brightness"
+msgstr "自適應亮度"
+
+#: src/effects/color/info.js:51
+msgid ""
+"Keeps the brightness inside an acceptable range, so blurred text stays "
+"readable on both dark and light backdrops."
+msgstr "將亮度保持在可接受範圍內，使模糊後的文字在深色和淺色背景上都能保持可讀。"
+
+#: src/effects/color/info.js:54 resources/ui/pages/shell/app-folders.ui:92
+#: resources/ui/pages/shell/dash.ui:119 resources/ui/pages/shell/overview.ui:92
+#: resources/ui/pages/shell/popup.ui:328
+msgid "Automatic"
+msgstr "自動"
+
+#: src/effects/color/info.js:55
+msgid "Choose the mode from the surface size. Turn off to pick one manually."
+msgstr "根據表面尺寸自動選擇模式。關閉後可手動選擇。"
+
+#: src/effects/color/info.js:59
+msgid "Mode"
+msgstr "模式"
+
+#: src/effects/color/info.js:60
+msgid "Used when automatic mode is off."
+msgstr "在自動模式關閉時生效。"
+
+#: src/effects/color/info.js:63
+msgid "Whole surface"
+msgstr "整個表面"
+
+#: src/effects/color/info.js:64
+msgid "Per pixel"
+msgstr "按像素"
+
+#: src/effects/color/info.js:68
+msgid "Minimum brightness"
+msgstr "最小亮度"
+
+#: src/effects/color/info.js:69
+msgid "The darkest the surface is allowed to be."
+msgstr "表面允許的最暗程度。"
+
+#: src/effects/color/info.js:78
+msgid "Maximum brightness"
+msgstr "最大亮度"
+
+#: src/effects/color/info.js:79
+msgid "The brightest the surface is allowed to be."
+msgstr "表面允許的最亮程度。"
+
+#: src/effects/color/info.js:92
 msgid "An effect that affects the luminosity of the image."
 msgstr "影響圖片亮度的效果。"
 
-#: src/effects/color/info.js:53
+#: src/effects/color/info.js:95
 msgid "Shift brightness"
 msgstr "偏移亮度"
 
-#: src/effects/color/info.js:54
+#: src/effects/color/info.js:96
 msgid "The brightness to add or remove from the image."
 msgstr "要為圖片增加或減少的亮度值。"
 
-#: src/effects/color/info.js:63
+#: src/effects/color/info.js:105
 msgid "Brightness multiplier"
 msgstr "亮度乘數"
 
-#: src/effects/color/info.js:64
+#: src/effects/color/info.js:106
 msgid ""
 "Multiplies image brightness; 0 is black and 1 leaves brightness unchanged."
 msgstr "與圖片亮度相乘；0 為純黑，1 保持亮度不變。"
 
-#: src/effects/color/info.js:73
+#: src/effects/color/info.js:115
 msgid "Contrast"
 msgstr "對比度"
 
-#: src/effects/color/info.js:74
+#: src/effects/color/info.js:116
 msgid "Adjusts image contrast around the selected contrast center."
 msgstr "圍繞所選對比度中心調整圖片對比度。"
 
-#: src/effects/color/info.js:83
+#: src/effects/color/info.js:125
 msgid "Contrast center"
 msgstr "對比度中心"
 
-#: src/effects/color/info.js:84
+#: src/effects/color/info.js:126
 msgid "The center of the contrast to use."
 msgstr "要使用的對比度中心。"
 
-#: src/effects/color/info.js:94
+#: src/effects/color/info.js:136
 msgid ""
 "Multiplies image saturation; 0 removes all color and 1 leaves saturation "
 "unchanged."
 msgstr "與圖片飽和度相乘；0 去除所有顏色，1 保持飽和度不變。"
 
-#: src/effects/color/info.js:106
+#: src/effects/color/info.js:148
 msgid "RGB to HSL (advanced effect)"
 msgstr "RGB 轉 HSL (進階效果)"
 
-#: src/effects/color/info.js:107
+#: src/effects/color/info.js:149
 msgid "Converts the image from RGBA color space to HSLA."
 msgstr "將圖片從 RGBA 色彩空間轉換為 HSLA。"
 
-#: src/effects/color/info.js:112
+#: src/effects/color/info.js:154
 msgid "HSL to RGB (advanced effect)"
 msgstr "HSL 轉 RGB (進階效果)"
 
-#: src/effects/color/info.js:113
+#: src/effects/color/info.js:155
 msgid "Converts the image from HSLA color space to RGBA."
 msgstr "將圖片從 HSLA 色彩空間轉換為 RGBA。"
 
@@ -211,15 +263,15 @@ msgstr "將圖片從 HSLA 色彩空間轉換為 RGBA。"
 msgid "Blur"
 msgstr "模糊"
 
-#: src/effects/effect_groups.js:18
+#: src/effects/effect_groups.js:19
 msgid "Texture"
 msgstr "紋理"
 
-#: src/effects/effect_groups.js:28
+#: src/effects/effect_groups.js:29
 msgid "Advanced"
 msgstr "進階"
 
-#: src/effects/effect_groups.js:29
+#: src/effects/effect_groups.js:30
 msgid "Building blocks that are mostly useful combined with other effects."
 msgstr "基礎元件多用於與其他效果搭配組合。"
 
@@ -273,7 +325,9 @@ msgstr "折射範圍"
 msgid ""
 "How far the bend reaches inward from the edge, past the corner radius. A "
 "wider bend is also deeper, like a wider bezel (0 keeps it at the rim)."
-msgstr "彎曲從邊緣向內延伸、越過圓角半徑的距離。彎曲範圍越寬，深度也越大，類似更寬的邊框（0 表示保持在邊緣）。"
+msgstr ""
+"彎曲從邊緣向內延伸、越過圓角半徑的距離。彎曲範圍越寬，深度也越大，類似更寬的"
+"邊框（0 表示保持在邊緣）。"
 
 #: src/effects/refraction/info.js:61
 msgid "Glass thickness"
@@ -312,8 +366,8 @@ msgid ""
 "sided mode, only the edge facing the light angle is lit (0 for top, 180 for "
 "bottom)."
 msgstr ""
-"菲涅爾眩光的方向或軸向，單位為度（正值順時針旋轉）。在雙側模式下，0 照亮上下邊緣；在單側模式下，只照亮面向光線角度的邊緣（0 "
-"為上側，180 為下側）。"
+"菲涅爾眩光的方向或軸向，單位為度（正值順時針旋轉）。在雙側模式下，0 照亮上下"
+"邊緣；在單側模式下，只照亮面向光線角度的邊緣（0 為上側，180 為下側）。"
 
 #: src/effects/refraction/info.js:101
 msgid "Fresnel glare width"
@@ -332,7 +386,9 @@ msgid ""
 "Light opposite edge pairs symmetrically. When disabled, only the edge facing "
 "the fresnel angle is lit (e.g. 180 lights the bottom edge, removing the "
 "glare from the top)."
-msgstr "對稱地照亮相對的兩組邊緣。禁用時，只照亮面向菲涅爾角度的邊緣（例如 180 照亮下邊緣，同時移除上邊緣的眩光）。"
+msgstr ""
+"對稱地照亮相對的兩組邊緣。禁用時，只照亮面向菲涅爾角度的邊緣（例如 180 照亮下"
+"邊緣，同時移除上邊緣的眩光）。"
 
 #: src/effects/refraction/info.js:116
 msgid "Specular glare strength"
@@ -342,7 +398,8 @@ msgstr "鏡面眩光強度"
 msgid ""
 "Strength of the white specular glare on the same edge pair as the fresnel "
 "glare, brighter on the light side (0 disables it)."
-msgstr "與菲涅爾眩光同一組邊緣上的白色鏡面眩光強度，向光一側更亮（0 表示禁用）。"
+msgstr ""
+"與菲涅爾眩光同一組邊緣上的白色鏡面眩光強度，向光一側更亮（0 表示禁用）。"
 
 #: src/effects/refraction/info.js:126
 msgid "Edge border"
@@ -352,7 +409,9 @@ msgstr "邊緣描線"
 msgid ""
 "Thin dark line along the straight side edges, away from the fresnel glare, "
 "outlining the glass on light backgrounds."
-msgstr "沿筆直側邊緣分佈的深色細線，不與菲涅爾眩光重疊，在淺色背景上勾勒出玻璃的輪廓。"
+msgstr ""
+"沿筆直側邊緣分佈的深色細線，不與菲涅爾眩光重疊，在淺色背景上勾勒出玻璃的輪"
+"廓。"
 
 #: src/effects/refraction/info.js:136
 msgid "Edge glow"
@@ -730,7 +789,7 @@ msgid "Main Menu"
 msgstr "主選單"
 
 #: resources/ui/pages/applications.ui:5
-#: src/preferences/pages/pipelines/components.js:43
+#: src/preferences/pages/pipelines/components.js:45
 msgid "Applications"
 msgstr "應用程式"
 
@@ -738,7 +797,7 @@ msgstr "應用程式"
 #: resources/ui/pages/shell/app-folders.ui:16
 #: resources/ui/pages/shell/component.ui:16 resources/ui/pages/shell/dash.ui:33
 #: resources/ui/pages/shell/overview.ui:16 resources/ui/pages/shell/panel.ui:33
-#: resources/ui/pages/shell/popup.ui:34
+#: resources/ui/pages/shell/popup.ui:40
 #: resources/ui/widgets/pipeline-choose-row.ui:4
 #: src/preferences/pages/pipelines/pipeline_page.js:83
 #: src/preferences/pages/pipelines/pipeline_row.js:69
@@ -749,7 +808,7 @@ msgstr "管道"
 #: resources/ui/pages/shell/app-folders.ui:21
 #: resources/ui/pages/shell/component.ui:20 resources/ui/pages/shell/dash.ui:37
 #: resources/ui/pages/shell/overview.ui:21 resources/ui/pages/shell/panel.ui:37
-#: resources/ui/pages/shell/popup.ui:38
+#: resources/ui/pages/shell/popup.ui:44
 msgid "Follow system theme"
 msgstr "跟隨系統主題"
 
@@ -757,18 +816,17 @@ msgstr "跟隨系統主題"
 #: resources/ui/pages/shell/app-folders.ui:22
 #: resources/ui/pages/shell/component.ui:21 resources/ui/pages/shell/dash.ui:38
 #: resources/ui/pages/shell/overview.ui:22 resources/ui/pages/shell/panel.ui:38
-#: resources/ui/pages/shell/popup.ui:39
+#: resources/ui/pages/shell/popup.ui:45
 msgid "Automatically switch the pipeline based on the system theme."
 msgstr "根據系統主題自動切換管道。"
 
 #: resources/ui/pages/applications.ui:50
 #: resources/ui/pages/shell/app-folders.ui:35
-#: resources/ui/pages/shell/app-folders.ui:77
+#: resources/ui/pages/shell/app-folders.ui:90
 #: resources/ui/pages/shell/component.ui:36 resources/ui/pages/shell/dash.ui:52
-#: resources/ui/pages/shell/dash.ui:95 resources/ui/pages/shell/overview.ui:35
-#: resources/ui/pages/shell/overview.ui:83 resources/ui/pages/shell/panel.ui:53
-#: resources/ui/pages/shell/panel.ui:194 resources/ui/pages/shell/popup.ui:54
-#: resources/ui/pages/shell/popup.ui:298
+#: resources/ui/pages/shell/dash.ui:117 resources/ui/pages/shell/overview.ui:35
+#: resources/ui/pages/shell/overview.ui:89 resources/ui/pages/shell/panel.ui:53
+#: resources/ui/pages/shell/popup.ui:60 resources/ui/pages/shell/popup.ui:326
 msgid "Light"
 msgstr "淺色"
 
@@ -776,18 +834,17 @@ msgstr "淺色"
 #: resources/ui/pages/shell/app-folders.ui:36
 #: resources/ui/pages/shell/component.ui:37 resources/ui/pages/shell/dash.ui:53
 #: resources/ui/pages/shell/overview.ui:36 resources/ui/pages/shell/panel.ui:54
-#: resources/ui/pages/shell/popup.ui:55
+#: resources/ui/pages/shell/popup.ui:61
 msgid "The pipeline used for light mode"
 msgstr "淺色模式使用的管道"
 
 #: resources/ui/pages/applications.ui:59
 #: resources/ui/pages/shell/app-folders.ui:43
-#: resources/ui/pages/shell/app-folders.ui:78
+#: resources/ui/pages/shell/app-folders.ui:91
 #: resources/ui/pages/shell/component.ui:45 resources/ui/pages/shell/dash.ui:61
-#: resources/ui/pages/shell/dash.ui:96 resources/ui/pages/shell/overview.ui:43
-#: resources/ui/pages/shell/overview.ui:84 resources/ui/pages/shell/panel.ui:62
-#: resources/ui/pages/shell/panel.ui:195 resources/ui/pages/shell/popup.ui:63
-#: resources/ui/pages/shell/popup.ui:299
+#: resources/ui/pages/shell/dash.ui:118 resources/ui/pages/shell/overview.ui:43
+#: resources/ui/pages/shell/overview.ui:90 resources/ui/pages/shell/panel.ui:62
+#: resources/ui/pages/shell/popup.ui:69 resources/ui/pages/shell/popup.ui:327
 msgid "Dark"
 msgstr "深色"
 
@@ -795,7 +852,7 @@ msgstr "深色"
 #: resources/ui/pages/shell/app-folders.ui:44
 #: resources/ui/pages/shell/component.ui:46 resources/ui/pages/shell/dash.ui:62
 #: resources/ui/pages/shell/overview.ui:44 resources/ui/pages/shell/panel.ui:63
-#: resources/ui/pages/shell/popup.ui:64
+#: resources/ui/pages/shell/popup.ui:70
 msgid "The pipeline used for dark mode"
 msgstr "深色模式使用的管道"
 
@@ -814,12 +871,12 @@ msgid "Opaque focused window"
 msgstr "窗口為焦點時不模糊"
 
 #: resources/ui/pages/applications.ui:102 resources/ui/pages/shell/panel.ui:78
-#: resources/ui/pages/shell/popup.ui:182
+#: resources/ui/pages/shell/popup.ui:202
 msgid "Corner radius"
 msgstr "圓角半徑"
 
 #: resources/ui/pages/applications.ui:109 resources/ui/pages/shell/panel.ui:85
-#: resources/ui/pages/shell/popup.ui:187
+#: resources/ui/pages/shell/popup.ui:214
 msgid "Rounded corners"
 msgstr "圓角"
 
@@ -892,23 +949,23 @@ msgstr "新增視窗"
 msgid "Excluded windows"
 msgstr "排除視窗"
 
-#: resources/ui/pages/applications.ui:212 resources/ui/pages/shell/panel.ui:184
-#: resources/ui/pages/shell/popup.ui:288
+#: resources/ui/pages/applications.ui:212 resources/ui/pages/shell/panel.ui:183
+#: resources/ui/pages/shell/popup.ui:317
 msgid "All"
 msgstr "全部"
 
-#: resources/ui/pages/applications.ui:213 resources/ui/pages/shell/panel.ui:185
-#: resources/ui/pages/shell/popup.ui:289
+#: resources/ui/pages/applications.ui:213 resources/ui/pages/shell/panel.ui:184
+#: resources/ui/pages/shell/popup.ui:318
 msgid "Top only"
 msgstr "僅頂部"
 
-#: resources/ui/pages/applications.ui:214 resources/ui/pages/shell/panel.ui:186
-#: resources/ui/pages/shell/popup.ui:290
+#: resources/ui/pages/applications.ui:214 resources/ui/pages/shell/panel.ui:185
+#: resources/ui/pages/shell/popup.ui:319
 msgid "Bottom only"
 msgstr "僅底部"
 
-#: resources/ui/pages/applications.ui:215 resources/ui/pages/shell/panel.ui:187
-#: resources/ui/pages/shell/popup.ui:291
+#: resources/ui/pages/applications.ui:215 resources/ui/pages/shell/panel.ui:186
+#: resources/ui/pages/shell/popup.ui:320
 msgid "None"
 msgstr "無"
 
@@ -971,143 +1028,166 @@ msgid "New Pipeline"
 msgstr "新增管道"
 
 #: resources/ui/pages/shell/app-folders.ui:58
+#: resources/ui/pages/shell/dash.ui:77 resources/ui/pages/shell/panel.ui:119
+#: resources/ui/pages/shell/popup.ui:164
+msgid "Override background"
+msgstr "覆蓋背景"
+
+#: resources/ui/pages/shell/app-folders.ui:64
 msgid "Application folder dialogs style"
 msgstr "應用程式資料夾對話框樣式"
 
 #: resources/ui/pages/shell/app-folders.ui:65
+msgid ""
+"If folder labels are hard to read, try Automatic to match the system theme."
+msgstr "如果資料夾標籤難以閱讀，可嘗試使用自動以比對系統主題。"
+
+#: resources/ui/pages/shell/app-folders.ui:73
 msgid "Blur behind folders"
 msgstr "模糊資料夾後方"
 
-#: resources/ui/pages/shell/app-folders.ui:66
+#: resources/ui/pages/shell/app-folders.ui:74
 msgid "Blur the app grid behind an open folder."
 msgstr "模糊開啟的資料夾後方應用程式網格。"
 
-#: resources/ui/pages/shell/app-folders.ui:75
-#: resources/ui/pages/shell/overview.ui:82
-msgid "Do not style"
-msgstr "原始風格"
-
-#: resources/ui/pages/shell/app-folders.ui:76
-#: resources/ui/pages/shell/dash.ui:94 resources/ui/pages/shell/overview.ui:85
-#: resources/ui/pages/shell/panel.ui:193 resources/ui/pages/shell/popup.ui:297
-msgid "Transparent"
-msgstr "透明"
-
-#: resources/ui/pages/shell/app-folders.ui:79
-#: resources/ui/pages/shell/dash.ui:97 resources/ui/pages/shell/overview.ui:86
-#: resources/ui/pages/shell/panel.ui:197 resources/ui/pages/shell/popup.ui:300
-msgid "Automatic"
-msgstr "自動"
+#: resources/ui/pages/shell/app-folders.ui:80
+#: resources/ui/pages/shell/popup.ui:31
+msgid "Backdrop pipeline"
+msgstr "背景管線"
 
 #: resources/ui/pages/shell/dash.ui:24 resources/ui/pages/shell/panel.ui:24
 msgid "Disable in overview"
 msgstr "在概覽(Overview)中停用"
 
-#: resources/ui/pages/shell/dash.ui:72 resources/ui/pages/shell/panel.ui:107
-#: resources/ui/pages/shell/popup.ui:153 resources/ui/pages/shell/shell.ui:51
+#: resources/ui/pages/shell/dash.ui:72 resources/ui/pages/shell/panel.ui:114
+#: resources/ui/pages/shell/popup.ui:159 resources/ui/pages/shell/shell.ui:51
 msgid "Background"
 msgstr "背景"
 
-#: resources/ui/pages/shell/dash.ui:77 resources/ui/pages/shell/panel.ui:112
-#: resources/ui/pages/shell/popup.ui:158
-msgid "Override background"
-msgstr "覆蓋背景"
+#: resources/ui/pages/shell/dash.ui:83 resources/ui/pages/shell/popup.ui:170
+msgid "Show border"
+msgstr "顯示邊框"
 
-#: resources/ui/pages/shell/dash.ui:83 resources/ui/pages/shell/panel.ui:118
-#: resources/ui/pages/shell/popup.ui:164
-msgid "Background style"
-msgstr "背景樣式"
+#: resources/ui/pages/shell/dash.ui:90 resources/ui/pages/shell/popup.ui:184
+msgid "Inner element styling"
+msgstr "內部元素樣式"
+
+#: resources/ui/pages/shell/dash.ui:99
+msgid "The dock sets its own background"
+msgstr "Dock 自帶背景"
+
+#: resources/ui/pages/shell/dash.ui:100
+msgid ""
+"Set Customize opacity to Default and turn off Customize the dash color in "
+"Dash to Dock's appearance settings"
+msgstr "在 Dash to Dock 的外觀設定中，將「自訂不透明度」設為預設，並關閉「自訂啟動器顏色」。"
 
 #: resources/ui/pages/shell/overview.ui:58
+msgid "Override overview component style"
+msgstr "覆蓋概覽元件樣式"
+
+#: resources/ui/pages/shell/overview.ui:64
 msgid "Overview components style"
 msgstr "概覽介面元件風格"
 
-#: resources/ui/pages/shell/overview.ui:59
+#: resources/ui/pages/shell/overview.ui:65
 msgid "For the dash, search and app folders"
 msgstr "用於 Dash、搜尋與應用程式資料夾"
 
-#: resources/ui/pages/shell/overview.ui:66
+#: resources/ui/pages/shell/overview.ui:73
 msgid "Workspace corner radius"
 msgstr "工作區圓角半徑"
 
+#: resources/ui/pages/shell/overview.ui:91
+msgid "Transparent"
+msgstr "透明"
+
 #: resources/ui/pages/shell/panel.ui:92
+msgid "Square corners near windows"
+msgstr "視窗靠近時使用直角"
+
+#: resources/ui/pages/shell/panel.ui:93
+msgid "Keep panel corners square when a window is near the panel"
+msgstr "當視窗靠近面板時，保持面板邊角為直角"
+
+#: resources/ui/pages/shell/panel.ui:99
 msgid "Force light text"
 msgstr "強制淺色文字"
 
-#: resources/ui/pages/shell/panel.ui:93
+#: resources/ui/pages/shell/panel.ui:100
 msgid "Useful with a light shell theme"
 msgstr "搭配淺色 Shell 主題效果更佳"
 
-#: resources/ui/pages/shell/panel.ui:99
+#: resources/ui/pages/shell/panel.ui:106
 msgid "Match theme in overview"
 msgstr "概覽介面跟隨主題"
 
-#: resources/ui/pages/shell/panel.ui:126
+#: resources/ui/pages/shell/panel.ui:125
+msgid "Contrast panel"
+msgstr "對比度面板"
+
+#: resources/ui/pages/shell/panel.ui:132
 msgid "Override background dynamically"
 msgstr "動態覆蓋背景"
 
-#: resources/ui/pages/shell/panel.ui:127
+#: resources/ui/pages/shell/panel.ui:133
 msgid "Changes the background when a window is near the panel"
 msgstr "視窗靠近面板時切換背景"
 
-#: resources/ui/pages/shell/panel.ui:134
+#: resources/ui/pages/shell/panel.ui:140
 msgid "When a window is near"
 msgstr "當視窗靠近時"
 
-#: resources/ui/pages/shell/panel.ui:135
+#: resources/ui/pages/shell/panel.ui:141
 msgid ""
 "Blur on Window Proximity: Blur only when a window is near the panel and "
 "transparent when it is not.\n"
 "Background on Window Proximity: Solid color background when a window is near "
-"the panel and blur when it is not."
+"the panel and blur when it is not.\n"
+"Transparent, Background on Window Proximity: Solid color background when a "
+"window is near the panel and transparent when it is not."
 msgstr ""
-"視窗靠近時模糊：僅當視窗靠近面板時模糊，否則保持透明。\n視窗靠近時使用背景：視窗靠近面板時使用純色背景，否則使用模糊。"
+"視窗靠近時模糊：僅當視窗靠近面板時模糊，否則透明。\n"
+"視窗靠近時使用背景：視窗靠近面板時使用純色背景，否則模糊。\n"
+"透明、視窗靠近時使用背景：視窗靠近面板時使用純色背景，否則透明。"
 
-#: resources/ui/pages/shell/panel.ui:144
+#: resources/ui/pages/shell/panel.ui:151
 msgid "Gradient background"
 msgstr "漸層背景"
 
-#: resources/ui/pages/shell/panel.ui:151
+#: resources/ui/pages/shell/panel.ui:158
 msgid "Gradient direction"
 msgstr "漸層方向"
 
-#: resources/ui/pages/shell/panel.ui:161
+#: resources/ui/pages/shell/panel.ui:168
 msgid "Compatibility"
 msgstr "相容性"
 
-#: resources/ui/pages/shell/panel.ui:166
-msgid "Hidetopbar extension"
-msgstr "Hide Top Bar 擴充"
-
-#: resources/ui/pages/shell/panel.ui:167
-msgid "Keeps the blur visible in the overview, best with static blur"
-msgstr "在概覽介面中保持模糊可見，搭配靜態模糊效果最佳"
-
-#: resources/ui/pages/shell/panel.ui:174
+#: resources/ui/pages/shell/panel.ui:173
 msgid "Blur original panel with Dash to Panel"
 msgstr "使用 Dash to Panel 模糊原廠面板"
 
-#: resources/ui/pages/shell/panel.ui:175
+#: resources/ui/pages/shell/panel.ui:174
 msgid "When Dash to Panel keeps the original panel"
 msgstr "適用於 Dash to Panel 保留原生面板的情況"
 
-#: resources/ui/pages/shell/panel.ui:196
-msgid "Contrasted"
-msgstr "比較"
-
-#: resources/ui/pages/shell/panel.ui:203
+#: resources/ui/pages/shell/panel.ui:192
 msgid "Blur on Window Proximity"
 msgstr "視窗靠近時模糊"
 
-#: resources/ui/pages/shell/panel.ui:204
+#: resources/ui/pages/shell/panel.ui:193
 msgid "Background on Window Proximity"
 msgstr "視窗靠近時使用背景"
 
-#: resources/ui/pages/shell/panel.ui:210
+#: resources/ui/pages/shell/panel.ui:194
+msgid "Transparent, Background on Window Proximity"
+msgstr "透明、視窗靠近時使用背景"
+
+#: resources/ui/pages/shell/panel.ui:200
 msgid "Top"
 msgstr "頂部"
 
-#: resources/ui/pages/shell/panel.ui:211
+#: resources/ui/pages/shell/panel.ui:201
 msgid "Bottom"
 msgstr "底部"
 
@@ -1120,67 +1200,79 @@ msgid ""
 "Blur the dimmed screen behind system dialogs, like the power off dialog."
 msgstr "模糊系統對話方塊（例如關機對話方塊）後方的變暗螢幕。"
 
-#: resources/ui/pages/shell/popup.ui:74
+#: resources/ui/pages/shell/popup.ui:80
 msgid "Blurred popups"
 msgstr "模糊的彈出視窗"
 
-#: resources/ui/pages/shell/popup.ui:79 resources/ui/pages/shell/popup.ui:194
+#: resources/ui/pages/shell/popup.ui:85 resources/ui/pages/shell/popup.ui:221
 msgid "Menus"
 msgstr "選單"
 
-#: resources/ui/pages/shell/popup.ui:85 resources/ui/pages/shell/popup.ui:201
+#: resources/ui/pages/shell/popup.ui:91 resources/ui/pages/shell/popup.ui:228
 msgid "Input method candidates"
 msgstr "輸入法候選詞"
 
-#: resources/ui/pages/shell/popup.ui:91 resources/ui/pages/shell/popup.ui:208
+#: resources/ui/pages/shell/popup.ui:97 resources/ui/pages/shell/popup.ui:235
 msgid "Quick settings"
 msgstr "快速設定"
 
-#: resources/ui/pages/shell/popup.ui:97 resources/ui/pages/shell/popup.ui:215
+#: resources/ui/pages/shell/popup.ui:103 resources/ui/pages/shell/popup.ui:242
 msgid "Quick settings submenus"
 msgstr "快速設定子選單"
 
-#: resources/ui/pages/shell/popup.ui:103 resources/ui/pages/shell/popup.ui:222
+#: resources/ui/pages/shell/popup.ui:109 resources/ui/pages/shell/popup.ui:249
 msgid "Screenshot panel"
 msgstr "截圖面板"
 
-#: resources/ui/pages/shell/popup.ui:109 resources/ui/pages/shell/popup.ui:229
+#: resources/ui/pages/shell/popup.ui:115 resources/ui/pages/shell/popup.ui:256
 msgid "Calendar and notification center"
 msgstr "日曆和通知中心"
 
-#: resources/ui/pages/shell/popup.ui:115 resources/ui/pages/shell/popup.ui:236
+#: resources/ui/pages/shell/popup.ui:121 resources/ui/pages/shell/popup.ui:263
 msgid "Notifications"
 msgstr "通知"
 
-#: resources/ui/pages/shell/popup.ui:121 resources/ui/pages/shell/popup.ui:243
+#: resources/ui/pages/shell/popup.ui:127 resources/ui/pages/shell/popup.ui:270
 msgid "Window and workspace switchers"
 msgstr "視窗和工作區切換器"
 
-#: resources/ui/pages/shell/popup.ui:127 resources/ui/pages/shell/popup.ui:250
+#: resources/ui/pages/shell/popup.ui:133 resources/ui/pages/shell/popup.ui:277
 msgid "Volume and brightness"
 msgstr "音量和亮度"
 
-#: resources/ui/pages/shell/popup.ui:133 resources/ui/pages/shell/popup.ui:257
+#: resources/ui/pages/shell/popup.ui:139 resources/ui/pages/shell/popup.ui:284
 msgid "Window resize hints"
 msgstr "視窗大小調整提示"
 
-#: resources/ui/pages/shell/popup.ui:139 resources/ui/pages/shell/popup.ui:264
+#: resources/ui/pages/shell/popup.ui:145 resources/ui/pages/shell/popup.ui:291
 msgid "Dialogs"
 msgstr "對話方塊"
 
-#: resources/ui/pages/shell/popup.ui:145 resources/ui/pages/shell/popup.ui:271
+#: resources/ui/pages/shell/popup.ui:151 resources/ui/pages/shell/popup.ui:298
 msgid "On-screen keyboard"
 msgstr "螢幕鍵盤"
 
-#: resources/ui/pages/shell/popup.ui:172
+#: resources/ui/pages/shell/popup.ui:177
+msgid "Show shadow"
+msgstr "顯示陰影"
+
+#: resources/ui/pages/shell/popup.ui:192
 msgid "Preserve shell theme"
 msgstr "保留 Shell 主題"
 
-#: resources/ui/pages/shell/popup.ui:173
+#: resources/ui/pages/shell/popup.ui:193
 msgid "Keep your shell theme's colors for popup controls."
 msgstr "為彈出視窗控制元件保留 Shell 主題的顏色。"
 
-#: resources/ui/pages/shell/popup.ui:278
+#: resources/ui/pages/shell/popup.ui:207
+msgid "Override corner radii"
+msgstr "覆蓋圓角半徑"
+
+#: resources/ui/pages/shell/popup.ui:208
+msgid "Follow the Shell theme when switched off."
+msgstr "關閉時跟隨 Shell 主題。"
+
+#: resources/ui/pages/shell/popup.ui:305
 msgid "Other popup surfaces"
 msgstr "其他彈出介面"
 
@@ -1220,7 +1312,7 @@ msgid "Menus, quick settings, notifications and dialogs"
 msgstr "選單、快速設定、通知與對話方塊"
 
 #: resources/ui/pages/shell/shell.ui:46
-#: src/preferences/pages/pipelines/components.js:19
+#: src/preferences/pages/pipelines/components.js:20
 msgid "Overview"
 msgstr "概覽"
 
@@ -1229,7 +1321,7 @@ msgid "The wallpaper behind the workspaces"
 msgstr "工作區後方的桌布"
 
 #: resources/ui/pages/shell/shell.ui:59
-#: src/preferences/pages/pipelines/components.js:23
+#: src/preferences/pages/pipelines/components.js:24
 msgid "App folders"
 msgstr "應用程式資料夾"
 
@@ -1242,7 +1334,7 @@ msgid "System"
 msgstr "系統"
 
 #: resources/ui/pages/shell/shell.ui:73
-#: src/preferences/pages/pipelines/components.js:27
+#: src/preferences/pages/pipelines/components.js:29
 msgid "Lock screen"
 msgstr "鎖定畫面"
 
@@ -1251,7 +1343,7 @@ msgid "Behind the password prompt"
 msgstr "密碼輸入框後方"
 
 #: resources/ui/pages/shell/shell.ui:81
-#: src/preferences/pages/pipelines/components.js:31
+#: src/preferences/pages/pipelines/components.js:33
 msgid "Screenshot"
 msgstr "截圖"
 
@@ -1264,7 +1356,7 @@ msgid "Extensions"
 msgstr "擴充套件"
 
 #: resources/ui/pages/shell/shell.ui:95
-#: src/preferences/pages/pipelines/components.js:35
+#: src/preferences/pages/pipelines/components.js:37
 msgid "Window List"
 msgstr "視窗列表"
 
@@ -1273,7 +1365,7 @@ msgid "The taskbar from the Window List extension"
 msgstr "Window List 擴充套件提供的工作列"
 
 #: resources/ui/pages/shell/shell.ui:103
-#: src/preferences/pages/pipelines/components.js:39
+#: src/preferences/pages/pipelines/components.js:41
 msgid "Coverflow Alt-Tab"
 msgstr "Coverflow Alt-Tab"
 
@@ -1326,7 +1418,8 @@ msgstr "不再需要 Rounded-blur"
 msgid ""
 "Blur my Shell handles rounded corners directly. You can remove the old "
 "library if nothing else uses it."
-msgstr "Blur my Shell 已直接處理圓角。如果沒有其他程式使用舊的程式庫，可以將其移除。"
+msgstr ""
+"Blur my Shell 已直接處理圓角。如果沒有其他程式使用舊的程式庫，可以將其移除。"
 
 #: src/preferences/legacy_blur_notice.js:31
 msgid "Removal instructions"
@@ -1351,14 +1444,16 @@ msgid ""
 "Installed through a package manager? Remove the gnome-rounded-blur package "
 "with the same package manager. Review its proposed changes before confirming."
 msgstr ""
-"如果模糊程式庫是透過套件管理器安裝的，請使用同一個套件管理器移除 gnome-rounded-blur "
-"套件。請在確認前先檢視其將要進行的變更。"
+"如果模糊程式庫是透過套件管理器安裝的，請使用同一個套件管理器移除 gnome-"
+"rounded-blur 套件。請在確認前先檢視其將要進行的變更。"
 
 #: src/preferences/legacy_blur_notice.js:62
 msgid ""
 "Installed with the old Blur my Shell helper? The instructions explain how to "
 "run its uninstaller."
-msgstr "如果模糊程式庫是使用舊版 Blur my Shell 輔助工具安裝的，說明中會介紹如何執行其解除安裝程式。"
+msgstr ""
+"如果模糊程式庫是使用舊版 Blur my Shell 輔助工具安裝的，說明中會介紹如何執行其"
+"解除安裝程式。"
 
 #: src/preferences/legacy_blur_notice.js:63
 msgid ""
@@ -1367,7 +1462,8 @@ msgid ""
 "a package-managed installation."
 msgstr ""
 "如果模糊程式庫是從原始碼建置的，請在原始建置目錄中執行「sudo ninja -C build "
-"uninstall」，或依照其安裝記錄操作。請勿使用輔助工具移除由套件管理器管理的安裝。"
+"uninstall」，或依照其安裝記錄操作。請勿使用輔助工具移除由套件管理器管理的安"
+"裝。"
 
 #: src/preferences/legacy_blur_notice.js:64
 msgid ""
@@ -1454,59 +1550,67 @@ msgstr "彈出視窗（淺色模式）"
 msgid "Popups (Dark mode)"
 msgstr "彈出視窗（深色模式）"
 
-#: src/preferences/pages/pipelines/components.js:20
+#: src/preferences/pages/pipelines/components.js:18
+msgid "Dialog backdrops"
+msgstr "對話方塊背景"
+
+#: src/preferences/pages/pipelines/components.js:21
 msgid "Overview (Light mode)"
 msgstr "概覽（淺色模式）"
 
-#: src/preferences/pages/pipelines/components.js:21
+#: src/preferences/pages/pipelines/components.js:22
 msgid "Overview (Dark mode)"
 msgstr "概覽（深色模式）"
 
-#: src/preferences/pages/pipelines/components.js:24
+#: src/preferences/pages/pipelines/components.js:25
 msgid "App folders (Light mode)"
 msgstr "應用程式資料夾（淺色模式）"
 
-#: src/preferences/pages/pipelines/components.js:25
+#: src/preferences/pages/pipelines/components.js:26
 msgid "App folders (Dark mode)"
 msgstr "應用程式資料夾（深色模式）"
 
-#: src/preferences/pages/pipelines/components.js:28
+#: src/preferences/pages/pipelines/components.js:27
+msgid "App folder backdrops"
+msgstr "應用程式資料夾背景"
+
+#: src/preferences/pages/pipelines/components.js:30
 msgid "Lock screen (Light mode)"
 msgstr "鎖定畫面（淺色模式）"
 
-#: src/preferences/pages/pipelines/components.js:29
+#: src/preferences/pages/pipelines/components.js:31
 msgid "Lock screen (Dark mode)"
 msgstr "鎖定畫面（深色模式）"
 
-#: src/preferences/pages/pipelines/components.js:32
+#: src/preferences/pages/pipelines/components.js:34
 msgid "Screenshot (Light mode)"
 msgstr "截圖（淺色模式）"
 
-#: src/preferences/pages/pipelines/components.js:33
+#: src/preferences/pages/pipelines/components.js:35
 msgid "Screenshot (Dark mode)"
 msgstr "截圖（深色模式）"
 
-#: src/preferences/pages/pipelines/components.js:36
+#: src/preferences/pages/pipelines/components.js:38
 msgid "Window List (Light mode)"
 msgstr "視窗列表（淺色模式）"
 
-#: src/preferences/pages/pipelines/components.js:37
+#: src/preferences/pages/pipelines/components.js:39
 msgid "Window List (Dark mode)"
 msgstr "視窗列表（深色模式）"
 
-#: src/preferences/pages/pipelines/components.js:40
+#: src/preferences/pages/pipelines/components.js:42
 msgid "Coverflow Alt-Tab (Light mode)"
 msgstr "Coverflow Alt-Tab（淺色模式）"
 
-#: src/preferences/pages/pipelines/components.js:41
+#: src/preferences/pages/pipelines/components.js:43
 msgid "Coverflow Alt-Tab (Dark mode)"
 msgstr "Coverflow Alt-Tab（深色模式）"
 
-#: src/preferences/pages/pipelines/components.js:44
+#: src/preferences/pages/pipelines/components.js:46
 msgid "Applications (Light mode)"
 msgstr "應用程式（淺色模式）"
 
-#: src/preferences/pages/pipelines/components.js:45
+#: src/preferences/pages/pipelines/components.js:47
 msgid "Applications (Dark mode)"
 msgstr "應用程式（深色模式）"
 
@@ -1576,6 +1680,30 @@ msgstr "所選圖片不是本機檔案"
 #: src/preferences/widgets/pipeline_choose_row.js:28
 msgid "Create new pipeline"
 msgstr "建立新管道"
+
+#~ msgid "Do not style"
+#~ msgstr "原始風格"
+
+#~ msgid "Background style"
+#~ msgstr "背景樣式"
+
+#~ msgid ""
+#~ "Blur on Window Proximity: Blur only when a window is near the panel and "
+#~ "transparent when it is not.\n"
+#~ "Background on Window Proximity: Solid color background when a window is "
+#~ "near the panel and blur when it is not."
+#~ msgstr ""
+#~ "視窗靠近時模糊：僅當視窗靠近面板時模糊，否則保持透明。\n"
+#~ "視窗靠近時使用背景：視窗靠近面板時使用純色背景，否則使用模糊。"
+
+#~ msgid "Hidetopbar extension"
+#~ msgstr "Hide Top Bar 擴充"
+
+#~ msgid "Keeps the blur visible in the overview, best with static blur"
+#~ msgstr "在概覽介面中保持模糊可見，搭配靜態模糊效果最佳"
+
+#~ msgid "Contrasted"
+#~ msgstr "比較"
 
 #~ msgid ""
 #~ "Makes the focused window opaque and the other ones blurred, helping with "
